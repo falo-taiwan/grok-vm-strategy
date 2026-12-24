@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<title id="title">FALO 四葉 Logo｜正式版</title><desc id="desc">FALO 四葉品牌標誌，四片心形綠葉包圍金色圓環與紫色中心。依 Force 提供的參考手工向量重構。</desc>
+<defs>
+<linearGradient id="formalGreen" gradientUnits="userSpaceOnUse" x1="512" y1="130" x2="512" y2="880"><stop stop-color="#CCE960"/><stop offset=".24" stop-color="#B4DD52"/><stop offset=".50" stop-color="#91CF4C"/><stop offset=".78" stop-color="#7DC54E"/><stop offset="1" stop-color="#5BAF43"/></linearGradient>
+<radialGradient id="gold" cx=".32" cy=".2" r=".84"><stop stop-color="#FFF5AE"/><stop offset=".32" stop-color="#FFD973"/><stop offset=".67" stop-color="#F8BD3E"/><stop offset="1" stop-color="#C28E24"/></radialGradient>
+<linearGradient id="gem" x1=".1" y1="0" x2=".75" y2="1"><stop stop-color="#F1D9FF"/><stop offset=".37" stop-color="#C7A1F7"/><stop offset=".76" stop-color="#D8B8FA"/><stop offset="1" stop-color="#F0D8FF"/></linearGradient>
+<radialGradient id="gemCore" cx=".40" cy=".25" r=".82"><stop stop-color="#A368E9"/><stop offset="1" stop-color="#C499F0" stop-opacity=".45"/></radialGradient>
+<clipPath id="leaves"><path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z"  />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z"  transform="translate(1024 0) scale(-1 1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z"  transform="translate(0 1008) scale(1 -1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z"  transform="translate(1024 1008) scale(-1 -1)" /></clipPath></defs>
+
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="#93CE4C" stroke="#4E792D" stroke-width="17" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="#93CE4C" stroke="#4E792D" stroke-width="17" transform="translate(1024 0) scale(-1 1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="#93CE4C" stroke="#4E792D" stroke-width="17" transform="translate(0 1008) scale(1 -1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="#93CE4C" stroke="#4E792D" stroke-width="17" transform="translate(1024 1008) scale(-1 -1)" />
+<rect x="128" y="128" width="768" height="754" fill="url(#formalGreen)" clip-path="url(#leaves)"/>
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="none" stroke="#7EB747" stroke-width="6" opacity=".75" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="none" stroke="#7EB747" stroke-width="6" opacity=".75" transform="translate(1024 0) scale(-1 1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="none" stroke="#7EB747" stroke-width="6" opacity=".75" transform="translate(0 1008) scale(1 -1)" />
+<path d="M 489 403 C 499 355 498 298 491 248 C 481 181 439 137 376 137 C 315 137 273 184 273 239 C 273 254 276 268 282 282 C 267 274 252 271 237 272 C 186 275 147 313 147 363 C 147 416 193 460 251 478 C 293 491 350 493 399 487 L 482 481 Z" fill="none" stroke="#7EB747" stroke-width="6" opacity=".75" transform="translate(1024 1008) scale(-1 -1)" />
+<path d="M 294 254 C 285 209 316 158 375 154 C 411 152 448 175 464 211 M 288 292 C 258 280 223 284 192 304 C 162 325 158 357 166 382" fill="none" stroke="#D5F376" stroke-width="7" opacity=".67" />
+<path d="M 294 254 C 285 209 316 158 375 154 C 411 152 448 175 464 211 M 288 292 C 258 280 223 284 192 304 C 162 325 158 357 166 382" fill="none" stroke="#D5F376" stroke-width="7" opacity=".67" transform="translate(1024 0) scale(-1 1)" />
+<path d="M 294 254 C 285 209 316 158 375 154 C 411 152 448 175 464 211 M 288 292 C 258 280 223 284 192 304 C 162 325 158 357 166 382" fill="none" stroke="#D5F376" stroke-width="7" opacity=".67" transform="translate(0 1008) scale(1 -1)" />
+<path d="M 294 254 C 285 209 316 158 375 154 C 411 152 448 175 464 211 M 288 292 C 258 280 223 284 192 304 C 162 325 158 357 166 382" fill="none" stroke="#D5F376" stroke-width="7" opacity=".67" transform="translate(1024 1008) scale(-1 -1)" />
+<g clip-path="url(#leaves)" fill="#EFFFA3" opacity=".2"><ellipse cx="353" cy="181" rx="27" ry="16" transform="rotate(-31 353 181)"/><ellipse cx="607" cy="183" rx="25" ry="16" transform="rotate(-34 607 183)"/><ellipse cx="206" cy="571" rx="23" ry="14" transform="rotate(-28 206 571)"/><ellipse cx="589" cy="565" rx="23" ry="14" transform="rotate(-28 589 565)"/></g>
+</g>
+<circle cx="512" cy="508" r="105" fill="#516F35" opacity=".22"/>
+<circle cx="512" cy="504" r="100" fill="url(#gold)" stroke="#765724" stroke-width="8"/>
+<circle cx="512" cy="504" r="91" fill="none" stroke="#FFF0AA" stroke-width="5" opacity=".88"/>
+<circle cx="512" cy="504" r="70" fill="url(#gem)" stroke="#885C31" stroke-width="7"/>
+<circle cx="512" cy="504" r="63" fill="none" stroke="#E4BBED" stroke-width="3" opacity=".82"/>
+<ellipse cx="514" cy="512" rx="26" ry="22" fill="url(#gemCore)"/>
+<ellipse cx="499" cy="473" rx="23" ry="17" transform="rotate(-17 499 473)" fill="#FFFFFF" opacity=".9"/>
+<ellipse cx="532" cy="460" rx="10" ry="5" fill="#FFF5FF" opacity=".85"/>
+<path d="M 459 534 Q 503 573 551 542" fill="none" stroke="#FFE8FF" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+</svg>
